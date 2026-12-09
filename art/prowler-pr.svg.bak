@@ -1,0 +1,37 @@
+<svg width="100%" viewBox="0 0 900 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pull request 13026 in prowler-cloud/prowler: fix(github): read workflow path from current zizmor output. Merged by a maintainer on November 23, 2026.">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0530"/>
+      <stop offset="1" stop-color="#050520"/>
+    </linearGradient>
+    <style>
+      .repo  { font: 400 14px ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B93C9 }
+      .title { font: 700 21px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #FFFFFF }
+      .meta  { font: 400 14px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C9D1FF }
+      .pill  { font: 700 14px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #FFFFFF }
+      .mono  { font: 600 14px ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="148" rx="12" fill="url(#card)" stroke="#A371F7" stroke-opacity=".6"/>
+
+  <!-- icono de merge, dibujado a mano -->
+  <g transform="translate(34 36)" fill="none" stroke="#A371F7" stroke-width="3.2" stroke-linecap="round">
+    <path d="M10 14 V64"/>
+    <path d="M10 22 C10 44 30 40 40 40"/>
+    <circle cx="10" cy="8"  r="7" fill="#0d0530"/>
+    <circle cx="10" cy="70" r="7" fill="#0d0530"/>
+    <circle cx="48" cy="40" r="7" fill="#0d0530"/>
+  </g>
+
+  <text x="112" y="42" class="repo">prowler-cloud/prowler  #13026</text>
+  <text x="112" y="74" class="title">fix(github): read workflow path from current zizmor output</text>
+
+  <!-- estado -->
+  <rect x="112" y="96" width="84" height="28" rx="14" fill="#8957E5"/>
+  <text x="154" y="115" text-anchor="middle" class="pill">Merged</text>
+
+  <text x="212" y="115" class="meta">reviewed and merged by a maintainer · Nov 23, 2026</text>
+  <text x="790" y="115" class="mono" fill="#3FB950">+69</text>
+  <text x="832" y="115" class="mono" fill="#F85149">−5</text>
+</svg>

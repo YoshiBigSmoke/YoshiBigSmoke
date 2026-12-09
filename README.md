@@ -1,74 +1,107 @@
-<p align="center"><img src="header.svg" width="100%" alt="Fernando Sanchez — Full-Stack Developer · Linux · Defensive Security"/></p>
+<p align="center"><img src="header.svg" width="100%" alt="Fernando Sanchez. Full-stack developer, Linux, defensive security."/></p>
 
 <p align="center">
-  <a href="https://kapi-liga.com"><img src="https://img.shields.io/badge/Kapitas-live_at_kapi--liga.com-F72585?style=flat-square"/></a>
-  <a href="https://github.com/prowler-cloud/prowler/pull/13026"><img src="https://img.shields.io/badge/Prowler-merged_PR_%2313026-4CC9F0?style=flat-square&logo=github&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Colorado_Springs,_CO-open_to_work-7209B7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/English_·_Spanish-bilingual-4361EE?style=flat-square"/>
+I build software that real people use, and I keep it running myself.<br/>
+Still studying, no certs yet, so here is the work instead.
 </p>
 
-## About me
-
-I've been programming since I was 15. Today I build and run software that real people use: I'm the sole developer of **[Kapitas](https://kapi-liga.com)**, a live amateur soccer league platform, and I built and shipped the website for a networking and fiber-optics company.
-
-Outside of web apps I run my own Linux servers (automated backups, restore scripts, scripted deploys), and I'm passionate about **defensive security**: I got a fix merged into [Prowler](https://github.com/prowler-cloud/prowler), an open-source cloud security tool, and I built [Centinela](https://github.com/YoshiBigSmoke/centinela), a guard that stops prompt injection before it reaches an AI coding agent.
-
-**Looking for:** IT support, help desk, data center or junior developer roles, in Colorado Springs or remote.
-
----
-
-## Featured work
-
-### ⚽ Kapitas — league management platform · [kapi-liga.com](https://kapi-liga.com)
-
-Live in production with real leagues, organizers, team captains and players. I'm the only developer: I work with a business partner who brings requirements from league organizers; I plan them, build them, deploy them and support users afterwards.
-
-- Authentication and role-based access (Auth.js, Argon2 password hashing)
-- Leagues, teams and matches, with a round-robin fixture generator and schedule-clash validation
-- Re-drawing a season that's already live from any matchday without breaking past results
-- 133 database migrations shipped while the app stays online
-- Six rounds of white-box security review (auth, IDOR, injection, uploads, headers) and a strict Content Security Policy
-- Server-side safeguards for minors (age gate, no direct messages for under-18s)
-
-**836 commits** since Aug 2026 · 100+ pages · ~100 API routes · 195 test scripts
-
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Vercel` `Cloudflare` · **[Case study →](https://github.com/YoshiBigSmoke/kapitas-case-study)** (source code is private, commercial project)
-
-<sub>Built with an AI-assisted workflow (Claude Code).</sub>
-
-### 🌐 Net Solution & Security — business website · [netsolutionsecurity.com](https://netsolutionsecurity.com)
+<p align="center"><img src="art/proof.svg" width="100%" alt="850+ commits on Kapitas as its only developer. A fix merged into Prowler, a 15k-star cloud security tool. Two live sites with real users."/></p>
 
 <p align="center">
-  <a href="https://netsolutionsecurity.com"><img src="art/net-solution.jpg" width="62%" alt="Net Solution &amp; Security — desktop"/></a>
-  &nbsp;
-  <a href="https://netsolutionsecurity.com"><img src="art/net-solution-movil.jpg" width="18%" alt="Net Solution &amp; Security — mobile"/></a>
+  <b>Open to:</b> IT support · help desk · data center · junior developer &nbsp;|&nbsp; Colorado Springs, CO or remote &nbsp;|&nbsp; English / Spanish
 </p>
 
-Website for a networking, fiber-optic and CCTV installer in Cancún, MX. Design, build and deploy: an app-style mobile UI with a one-tap WhatsApp quote, a static export on shared cPanel hosting, a strict Content Security Policy with HSTS, and a WebP image pipeline.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Apache`
-
----
-
-## More projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[centinela](https://github.com/YoshiBigSmoke/centinela)** | Prompt-injection quarantine for Claude Code. It checks every tool result before the model sees it, quarantines anything suspicious, alerts you and keeps the original for review. Evaluated against real attack samples. | `Python` `Bash` |
-| **[bedrock-community-server](https://github.com/YoshiBigSmoke/bedrock-community-server)** | A self-hosted Minecraft Bedrock server I run in production for a friends' community: custom Python plugins, a declarative season config, automated daily backups with a fail-safe restore script, and scripted deploys. | `Python` `Bash` `Docker` `Linux` |
-| **[brinca-ajolote](https://github.com/YoshiBigSmoke/brinca-ajolote)** | A 2D speedrun platformer with deterministic physics, levels written as ASCII text, and a bot that checks every level is beatable before each build. All art and audio are generated from code. | `JavaScript` `Phaser 3` `Vite` `Node.js` |
-| **[financial-analyzer](https://github.com/YoshiBigSmoke/financial-analyzer)** | A desktop stock-analysis app with candlestick charts, fundamentals, technical indicators, and 100k Monte Carlo simulations (GBM + GARCH). | `Rust (Tauri)` `React` `Python` `DuckDB` |
+<br/>
 
 ## Open source
 
-- **[prowler-cloud/prowler#13026](https://github.com/prowler-cloud/prowler/pull/13026)** · *merged*: fixed a silent false negative in a security check. zizmor renamed a field in its JSON output, so Prowler's GitHub Actions workflow scan skipped every finding and reported **PASS for every repository**. I fixed the parser with a fallback for older versions, turned the silent skip into a logged warning, and added regression tests.
+<a href="https://github.com/prowler-cloud/prowler/pull/13026"><img src="art/prowler-pr.svg" width="100%" alt="prowler-cloud/prowler #13026, merged: fix(github): read workflow path from current zizmor output"/></a>
 
----
+[Prowler](https://github.com/prowler-cloud/prowler) scans cloud accounts for security problems. One of its GitHub checks was quietly reporting **PASS for every repository**, because a tool it depends on had renamed a field. I tracked it down, fixed the parser, added tests, and the maintainers merged it.
 
-## Tech I use
+In review now: Prowler [#13683](https://github.com/prowler-cloud/prowler/pull/13683) and [#13684](https://github.com/prowler-cloud/prowler/pull/13684) · LiteChat [#6](https://github.com/Casellus/LiteChat/pull/6) · Omarchy [#14479](https://github.com/omacom/omarchy/pull/14479)
 
-**Languages:** TypeScript · JavaScript · Python · Bash · SQL<br/>
-**Web:** Next.js · React · Node.js · Tailwind CSS · Prisma<br/>
-**Data:** PostgreSQL · DuckDB · SQLite<br/>
-**Infra & ops:** Linux (Arch daily driver) · Docker · Git · Vercel · Cloudflare · DigitalOcean · backups & restores<br/>
-**Learning now:** C and Rust (systems programming) · networking and security fundamentals
+<br/>
+
+## In production
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kapi-liga.com"><img src="art/kapitas.jpg" alt="Kapitas: the leagues page, with live leagues, teams and players"/></a>
+      <h3><a href="https://kapi-liga.com">Kapitas</a></h3>
+      Amateur soccer leagues, start to finish: fixtures, schedules, live results, team and player profiles. Real leagues play on it every week and I'm the only developer.<br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code><br/><br/>
+      <a href="https://github.com/YoshiBigSmoke/kapitas-case-study"><b>Read the case study →</b></a><br/>
+      <sub>Source is private (commercial project). Built with an AI-assisted workflow.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://netsolutionsecurity.com"><img src="art/net-solution.jpg" alt="Net Solution &amp; Security: home page"/></a>
+      <h3><a href="https://netsolutionsecurity.com">Net Solution &amp; Security</a></h3>
+      Website for a networking, fiber-optic and CCTV installer in Cancún. I designed it, built it and deployed it, with a one-tap WhatsApp quote for mobile visitors.<br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code><br/><br/>
+      <a href="https://netsolutionsecurity.com"><b>Visit the site →</b></a><br/>
+      <sub>Source is private (client project).</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## Also built
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/YoshiBigSmoke/centinela">centinela</a></h4>
+      Stops prompt injection before it reaches an AI coding agent. Tested against real attack samples.<br/>
+      <sub><code>Python</code> <code>Bash</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/YoshiBigSmoke/bedrock-community-server">bedrock-community-server</a></h4>
+      The Minecraft server I run for friends: custom plugins, daily backups, a restore I actually tested.<br/>
+      <sub><code>Python</code> <code>Docker</code> <code>Linux</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/YoshiBigSmoke/brinca-ajolote">brinca-ajolote</a></h4>
+      A browser platformer where a bot proves every level can be beaten before each build.<br/>
+      <sub><code>JavaScript</code> <code>Phaser 3</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/YoshiBigSmoke/financial-analyzer">financial-analyzer</a></h4>
+      Desktop app for stock analysis: charts, fundamentals and Monte Carlo forecasts, all local.<br/>
+      <sub><code>Tauri</code> <code>React</code> <code>Python</code> <code>DuckDB</code></sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## Stack
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-0d0530?style=for-the-badge&logo=typescript&logoColor=4CC9F0" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-0d0530?style=for-the-badge&logo=javascript&logoColor=4CC9F0" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Python-0d0530?style=for-the-badge&logo=python&logoColor=4CC9F0" alt="Python"/>
+  <img src="https://img.shields.io/badge/Bash-0d0530?style=for-the-badge&logo=gnubash&logoColor=4CC9F0" alt="Bash"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0d0530?style=for-the-badge&logo=postgresql&logoColor=4CC9F0" alt="PostgreSQL"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Next.js-0d0530?style=for-the-badge&logo=nextdotjs&logoColor=F72585" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-0d0530?style=for-the-badge&logo=react&logoColor=F72585" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-0d0530?style=for-the-badge&logo=nodedotjs&logoColor=F72585" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Tailwind-0d0530?style=for-the-badge&logo=tailwindcss&logoColor=F72585" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Prisma-0d0530?style=for-the-badge&logo=prisma&logoColor=F72585" alt="Prisma"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Linux-0d0530?style=for-the-badge&logo=archlinux&logoColor=A371F7" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Docker-0d0530?style=for-the-badge&logo=docker&logoColor=A371F7" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-0d0530?style=for-the-badge&logo=git&logoColor=A371F7" alt="Git"/>
+  <img src="https://img.shields.io/badge/Vercel-0d0530?style=for-the-badge&logo=vercel&logoColor=A371F7" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Cloudflare-0d0530?style=for-the-badge&logo=cloudflare&logoColor=A371F7" alt="Cloudflare"/>
+  <img src="https://img.shields.io/badge/DigitalOcean-0d0530?style=for-the-badge&logo=digitalocean&logoColor=A371F7" alt="DigitalOcean"/>
+</p>
+
+<sub>Learning now: C and Rust, networking, and security fundamentals (studying for Security+).</sub>
