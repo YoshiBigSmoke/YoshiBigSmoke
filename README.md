@@ -19,8 +19,6 @@ Still studying, no certs yet, so here is the work instead.
 
 [Prowler](https://github.com/prowler-cloud/prowler) scans cloud accounts for security problems. One of its GitHub checks was quietly reporting **PASS for every repository**, because a tool it depends on had renamed a field. I tracked it down, fixed the parser, added tests, and the maintainers merged it.
 
-In review now: Prowler [#13683](https://github.com/prowler-cloud/prowler/pull/13683) and [#13684](https://github.com/prowler-cloud/prowler/pull/13684) · LiteChat [#6](https://github.com/Casellus/LiteChat/pull/6) · Omarchy [#14479](https://github.com/omacom/omarchy/pull/14479)
-
 <br/>
 
 ## In production
