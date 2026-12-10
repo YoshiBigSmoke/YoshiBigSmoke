@@ -1,0 +1,40 @@
+<svg width="100%" viewBox="0 0 900 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two sides. Break: security, covering web, binaries and IoT. Build: software, covering web apps, desktop, games and servers. Every one of them starts as a challenge: if I don't know it, I learn it.">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0530"/>
+      <stop offset="1" stop-color="#050520"/>
+    </linearGradient>
+    <linearGradient id="holo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4CC9F0"/>
+      <stop offset=".5" stop-color="#A371F7"/>
+      <stop offset="1" stop-color="#F72585"/>
+    </linearGradient>
+    <style>
+      .cmd   { font: 400 14px ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace }
+      .big   { font: 800 36px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: .5px }
+      .what  { font: 600 16px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E6E9FF }
+      .note  { font: 400 13px ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B93C9 }
+      .motto { font: 600 17px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E6E9FF }
+    </style>
+  </defs>
+
+  <!-- lado 1: romper -->
+  <rect x="1" y="1" width="440" height="168" rx="12" fill="url(#card)" stroke="#4CC9F0" stroke-opacity=".55"/>
+  <rect x="1" y="28" width="4" height="114" rx="2" fill="#4CC9F0"/>
+  <text x="28" y="42" class="cmd" fill="#4CC9F0">~$ break</text>
+  <text x="28" y="88" class="big" fill="#4CC9F0">Security</text>
+  <text x="28" y="118" class="what">Web · Binaries · IoT &amp; wireless</text>
+  <text x="28" y="145" class="note">I take things apart to see how they fail.</text>
+
+  <!-- lado 2: construir -->
+  <rect x="459" y="1" width="440" height="168" rx="12" fill="url(#card)" stroke="#F72585" stroke-opacity=".55"/>
+  <rect x="459" y="28" width="4" height="114" rx="2" fill="#F72585"/>
+  <text x="486" y="42" class="cmd" fill="#F72585">~$ build</text>
+  <text x="486" y="88" class="big" fill="#F72585">Software</text>
+  <text x="486" y="118" class="what">Web apps · Desktop · Games · Servers</text>
+  <text x="486" y="145" class="note">I ship things that real people use.</text>
+
+  <!-- lo que une los dos lados -->
+  <rect x="1" y="187" width="898" height="62" rx="12" fill="url(#card)" stroke="url(#holo)" stroke-opacity=".7"/>
+  <text x="450" y="224" text-anchor="middle" class="motto">Both start as a challenge. If I don't know it, I learn it.</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg width="100%" viewBox="0 0 900 168" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal listing of the workshop folder: brinca-ajolote, a browser platformer. bedrock-community-server, a Minecraft server for friends. financial-analyzer, a desktop stock analysis app, archived.">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0530"/>
+      <stop offset="1" stop-color="#050520"/>
+    </linearGradient>
+    <style>
+      @keyframes show  { from { opacity: 0; transform: translateX(-8px) } to { opacity: 1; transform: none } }
+      .l  { opacity: 0; animation: show .5s ease-out forwards }
+      .l1 { animation-delay: .6s } .l2 { animation-delay: 1.2s } .l3 { animation-delay: 1.8s } .l4 { animation-delay: 2.4s }
+      .cmd  { font: 400 14px ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; fill: #8B93C9 }
+      .dir  { font: 600 15px ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace }
+      .what { font: 400 14px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C9D1FF }
+      @media (prefers-reduced-motion: reduce) { .l { animation: none; opacity: 1 } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="166" rx="12" fill="url(#card)" stroke="#A371F7" stroke-opacity=".45"/>
+
+  <!-- botones de ventana -->
+  <circle cx="26" cy="24" r="5" fill="#F72585" opacity=".8"/>
+  <circle cx="44" cy="24" r="5" fill="#A371F7" opacity=".8"/>
+  <circle cx="62" cy="24" r="5" fill="#4CC9F0" opacity=".8"/>
+
+  <text x="28" y="58" class="cmd">~$ ls workshop/</text>
+
+  <g class="l l1">
+    <text x="28" y="88" class="dir" fill="#4CC9F0">brinca-ajolote/</text>
+    <text x="330" y="88" class="what">browser platformer · a bot proves every level can be beaten</text>
+  </g>
+  <g class="l l2">
+    <text x="28" y="114" class="dir" fill="#4CC9F0">bedrock-community-server/</text>
+    <text x="330" y="114" class="what">Minecraft server for friends · plugins, backups, deploys</text>
+  </g>
+  <g class="l l3">
+    <text x="28" y="140" class="dir" fill="#8B93C9">financial-analyzer/</text>
+    <text x="330" y="140" class="what">desktop stock analysis · archived, no longer developed</text>
+  </g>
+  <g class="l l4">
+    <text x="800" y="58" text-anchor="end" class="cmd">3 projects</text>
+  </g>
+</svg>
