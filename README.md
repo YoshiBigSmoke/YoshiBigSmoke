@@ -28,7 +28,7 @@ I'm not a professional pentester. Everything here is self-taught: research, labs
       IDOR, SQL injection, command injection and broken auth, on Hack The Box and on targets I host myself, including a vulnerable app I wrote to study IDOR.<br/><br/>
       I wrote <a href="https://github.com/YoshiBigSmoke/certsweep"><b>certsweep</b></a>, which maps live sites by country from public certificate logs, without touching a target.<br/><br/>
       Reading other people's code for mistakes is how I found the Prowler bug below.<br/><br/>
-      <sub><code>Burp Suite</code> <code>Python</code> <code>Nmap</code> <code>Linux</code></sub>
+      <sub><code>Burp Suite</code> <code>Python</code> <code>Linux</code></sub>
     </td>
     <td width="33%" valign="top">
       <h4>Binaries</h4>
@@ -89,13 +89,8 @@ I'm not a professional pentester. Everything here is self-taught: research, labs
 ## Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Hack_The_Box-0d0530?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"/>
   <img src="https://img.shields.io/badge/Ghidra-0d0530?style=for-the-badge&logoColor=3DDC97" alt="Ghidra"/>
-  <img src="https://img.shields.io/badge/GDB-0d0530?style=for-the-badge&logoColor=3DDC97" alt="GDB"/>
   <img src="https://img.shields.io/badge/Burp_Suite-0d0530?style=for-the-badge&logo=burpsuite&logoColor=3DDC97" alt="Burp Suite"/>
-  <img src="https://img.shields.io/badge/Nmap-0d0530?style=for-the-badge&logoColor=3DDC97" alt="Nmap"/>
-  <img src="https://img.shields.io/badge/YARA-0d0530?style=for-the-badge&logoColor=3DDC97" alt="YARA"/>
-  <img src="https://img.shields.io/badge/Kali-0d0530?style=for-the-badge&logo=kalilinux&logoColor=3DDC97" alt="Kali Linux"/>
 </p>
 <p>
   <img src="https://img.shields.io/badge/TypeScript-0d0530?style=for-the-badge&logo=typescript&logoColor=4CC9F0" alt="TypeScript"/>
